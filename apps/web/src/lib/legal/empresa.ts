@@ -52,7 +52,7 @@ export const EMPRESA: DadosEmpresa = {
   emailPrivacidade: PENDENTE,
   emailSuporte: PENDENTE,
   encarregado: PENDENTE,
-  dominioPublico: 'https://crm-robusto-nine.vercel.app',
+  dominioPublico: 'https://crm.techjg.com.br',
   foro: PENDENTE,
 };
 

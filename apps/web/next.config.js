@@ -41,3 +41,5 @@ const nextConfig = {
   },
 };
 module.exports = withSerwist(nextConfig);
+module.exports.output = 'standalone';
+module.exports.experimental = { ...module.exports.experimental, cpus: 1, outputFileTracingRoot: require('path').resolve(__dirname, '../..') };

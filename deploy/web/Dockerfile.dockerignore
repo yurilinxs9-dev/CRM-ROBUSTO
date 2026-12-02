@@ -1,0 +1,10 @@
+**
+!package.json
+!package-lock.json
+!apps
+!apps/web
+!apps/web/**
+apps/web/.env*
+apps/web/node_modules
+apps/web/.next
+apps/web/*.tsbuildinfo
